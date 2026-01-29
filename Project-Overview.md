@@ -26,7 +26,7 @@ AthleteFuel is aimed at athletes, gym users, and physically active individuals w
 - Personal trainers
 
 **Context of use:**
-- The system will be accessed mainly through mobile devices and web browsers.
+- The system will be accessed mainly through web browsers.
 - Users interact with the system to create workout schedules, register supplements, and receive reminders.
 
 **Interacting systems and hardware:**
