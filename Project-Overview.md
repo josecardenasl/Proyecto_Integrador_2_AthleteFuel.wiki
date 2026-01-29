@@ -33,6 +33,10 @@ AthleteFuel is aimed at athletes, gym users, and physically active individuals w
 - Web browsers
 - Notification systems (email or in-app notifications)
 
+**Context Diagram:**
+
+<img width="732" height="761" alt="image" src="https://github.com/user-attachments/assets/b457cca7-d345-4ee5-8304-4c5a586a68af" />
+
 
 
 
