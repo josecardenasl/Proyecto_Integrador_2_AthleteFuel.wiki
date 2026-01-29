@@ -7,7 +7,9 @@ AthleteFuel is a software solution designed to help athletes organize their dail
 ### Project Team Members and Roles
 
 | Name | Institutional Email | Role |
+
 |-----|---------------------|-------|------|
+
 | Jose David Cardenas | jdcardenal@eafit.edu.co | Scrum Master/Backend Developer |
 | Samuel Lenis Mira | slenism@eafit.edu.co | Frontend Developer/Backend Developer |
 | Julian Osorio Alturo | josorioa3@eafit.edu.co | Tester/Frontend Developer |
