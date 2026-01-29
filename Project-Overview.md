@@ -49,6 +49,16 @@ The interaction process between users and AthleteFuel is described as follows:
 Each type of user interacts with the system through a simple interface that allows them to plan, monitor, and adjust their activities efficiently.
 
 
+### Glossary of Terms
+
+- **Athlete**: A user who follows a training routine and uses supplements.
+- **Workout Routine**: A scheduled set of physical exercises.
+- **Supplement Intake**: Planned consumption of nutritional supplements.
+- **Reminder**: A notification that alerts users about workouts or supplement intake.
+- **User Profile**: Personal information and goals defined by the user.
+
+
+
 
 
 
