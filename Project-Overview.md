@@ -35,7 +35,18 @@ AthleteFuel is aimed at athletes, gym users, and physically active individuals w
 
 **Context Diagram:**
 
-<img width="732" height="761" alt="image" src="https://github.com/user-attachments/assets/b457cca7-d345-4ee5-8304-4c5a586a68af" />
+<img width="632" height="661" alt="image" src="https://github.com/user-attachments/assets/b457cca7-d345-4ee5-8304-4c5a586a68af" />
+
+
+### Interaction Process Description
+
+The interaction process between users and AthleteFuel is described as follows:
+
+- **Athletes** create an account, define their fitness goals, schedule workouts, and register supplement intake times.
+- **Personal trainers** can assist athletes by recommending routines and supplements.
+- **Administrators** manage system configurations and user data.
+
+Each type of user interacts with the system through a simple interface that allows them to plan, monitor, and adjust their activities efficiently.
 
 
 
