@@ -46,7 +46,7 @@ The following web and digital applications were analyzed due to their similarity
 - **Description:** Provides workout plans and coaching tools mainly for personal trainers.
 - **Differentiation:** AthleteFuel is designed for individual athletes who want a simple and independent web-based planning tool.
 
-#### 3. Strong
+**3. Strong**
 - **Company:** Strong Fitness PTE
 - **Cost:** Free with paid features
 - **Description:** Tracks workouts and gym progress.
