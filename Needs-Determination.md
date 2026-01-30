@@ -8,7 +8,7 @@ To identify the functional requirements of AthleteFuel, a requirements elicitati
 - User scenario definition
 
 **Participants:**
-- Project team members (developers and project manager)
+- Project team members (developers/Scrum master and client)
 
 **Date:**
 - January 2026
