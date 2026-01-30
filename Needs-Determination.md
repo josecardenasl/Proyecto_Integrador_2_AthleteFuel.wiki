@@ -28,3 +28,27 @@ During brainstorming sessions, the team discussed common problems faced by athle
 - Meeting notes
 - Requirement lists
 - User interaction scenarios
+
+
+### Competition Analysis
+
+The following web and digital applications were analyzed due to their similarity to AthleteFuel:
+
+#### 1. MyFitnessPal
+- **Company:** MyFitnessPal Inc.
+- **Cost:** Free with premium subscription
+- **Description:** Focuses on nutrition tracking and calorie counting.
+- **Differentiation:** AthleteFuel focuses on structured workout scheduling and precise supplement intake planning rather than calorie tracking.
+
+#### 2. Trainerize
+- **Company:** ABC Fitness Solutions
+- **Cost:** Paid subscription
+- **Description:** Provides workout plans and coaching tools mainly for personal trainers.
+- **Differentiation:** AthleteFuel is designed for individual athletes who want a simple and independent web-based planning tool.
+
+#### 3. Strong
+- **Company:** Strong Fitness PTE
+- **Cost:** Free with paid features
+- **Description:** Tracks workouts and gym progress.
+- **Differentiation:** AthleteFuel integrates both workout schedules and supplement intake management in a single web application.
+
