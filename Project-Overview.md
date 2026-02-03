@@ -57,7 +57,8 @@ Each type of user interacts with the system through a simple interface that allo
 - **Reminder**: A notification that alerts users about workouts or supplement intake.
 - **User Profile**: Personal information and goals defined by the user.
 
-
+### Interactive mockup
+https://www.figma.com/make/rn7JuWKbinjBMwcxnC6lSH/Create-Interactive-Mockups?p=f&t=qZZKzyme7Mmbu2iq-0&fullscreen=1
 
 
 
