@@ -11,7 +11,7 @@ To identify the functional requirements of AthleteFuel, a requirements elicitati
 - Project team members (developers/Scrum master and client)
 
 **Date:**
-- January 2026
+- February 2026
 
 **Process description:**
 During brainstorming sessions, the team discussed common problems faced by athletes when organizing workout routines and supplement intake. Additionally, existing web-based fitness platforms were analyzed to identify essential and missing functionalities. Based on this information, user scenarios were created to define how different users would interact with the system.
@@ -25,9 +25,9 @@ During brainstorming sessions, the team discussed common problems faced by athle
 - The system shall allow administrators to manage users and system data.
 
 **Evidence:**
-- Meeting notes
-- Requirement lists
-- User interaction scenarios
+- List of ideas
+- Team meeting
+- Meeting with the client
 
 
 ### Competition Analysis
