@@ -53,7 +53,7 @@ The AthleteFuel MVP aims to provide a web-based solution that allows athletes an
 
 - Typical CRUD operations: between 0.1 and 0.5 seconds.
 
-Availability target:
+### Availability target:
 
 - MVP availability between 95% and 99%.
 
