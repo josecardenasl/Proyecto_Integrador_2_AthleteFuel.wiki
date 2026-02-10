@@ -1,4 +1,4 @@
-### scope (MVP)
+## scope (MVP)
 The AthleteFuel MVP aims to provide a web-based solution that allows athletes and physically active users to organize their workout routines and supplement intake schedules in a simple and structured manner.
 
 The MVP will include the following functionalities:
@@ -30,7 +30,7 @@ Out of Scope (Future Versions)
 - Mobile push notifications.
 
 
-### System Dimensions and Non-Functional Requirements
+## System Dimensions and Non-Functional Requirements
 System Dimensions (Estimated for MVP)
 
 Registered users: 200 – 2,000 users.
