@@ -33,15 +33,15 @@ The AthleteFuel MVP aims to provide a web-based solution that allows athletes an
 ## System Dimensions and Non-Functional Requirements
 ### System Dimensions (Estimated for MVP)
 
-- Registered users: 200 – 2,000 users.
+- Registered users: 1 – 5 users. (most of them team members)
 
-- Concurrent users (peak): 20 – 100 users.
+- Concurrent users (peak): 1 – 5 users.
 
 - Requests per second (RPS):
 
 - Average: 1 – 5 RPS
 
-- Peak: 10 – 30 RPS
+- Peak: 1 – 6 RPS
 
 - Scheduled events:
 
@@ -49,17 +49,57 @@ The AthleteFuel MVP aims to provide a web-based solution that allows athletes an
 
 - Each user may have 7–21 supplement intake events per week.
 
-- For 1,000 users: approximately 12,000–31,000 reminders per week.
-
 - Expected latency:
 
-- Typical CRUD operations: under 500 ms.
+- Typical CRUD operations: between 0.1 and 0.5 seconds.
 
 Availability target:
 
 - MVP availability between 95% and 99%.
 
-Persistence:
+### Persistence:
 
 - Relational database with daily backups.
+Non-Functional Requirements
 
+### Security
+
+- Secure password storage using hashing algorithms (bcrypt or argon2).
+
+- Authentication using sessions or JWT.
+
+- HTTPS for all client–server communication.
+
+- Access control to ensure users can only access their own data.
+
+- Input validation and CSRF protection where applicable.
+
+### Usability
+
+- Simple and intuitive user interface.
+
+- Clear flows for creating routines and supplement schedules.
+
+- Visual calendar or agenda representation.
+
+- User feedback for successful or failed actions.
+
+### Accessibility
+
+- Adequate color contrast and readable typography.
+
+- Proper form labeling.
+
+- Basic keyboard navigation support.
+
+### Scalability
+
+- Separation of web/API services from background job processing.
+
+- Asynchronous processing for reminders and notifications.
+
+### Observability
+
+- Logging of errors and reminder delivery status.
+
+- Basic metrics such as number of reminders sent per day.
