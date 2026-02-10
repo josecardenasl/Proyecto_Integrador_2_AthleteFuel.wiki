@@ -103,3 +103,49 @@ Non-Functional Requirements
 - Logging of errors and reminder delivery status.
 
 - Basic metrics such as number of reminders sent per day.
+## Domain Modeling
+### Main Domain Entities
+
+- #### User
+
+Stores user data such as name, email, encrypted password, time zone, goals, and notification preferences.
+
+WorkoutPlan
+
+Represents a training plan created by the user.
+
+WorkoutSession
+
+A scheduled workout session with date, time, duration, type, and completion status.
+
+Supplement
+
+Represents a supplement registered by the user.
+
+SupplementIntakeSchedule
+
+Defines when and how a supplement should be consumed (time, dosage, frequency, date range).
+
+Reminder
+
+Represents a scheduled reminder for a workout or supplement intake.
+
+Notification
+
+Represents an in-app notification delivered to the user.
+
+Entity Relationships
+
+A User can have multiple WorkoutPlans.
+
+A WorkoutPlan contains multiple WorkoutSessions.
+
+A User can register multiple Supplements.
+
+A User can have multiple SupplementIntakeSchedules, each associated with one Supplement.
+
+A User can have multiple Reminders.
+
+Reminders are associated with either a WorkoutSession or a SupplementIntakeSchedule.
+
+Notifications are generated from Reminders and belong to a User.
