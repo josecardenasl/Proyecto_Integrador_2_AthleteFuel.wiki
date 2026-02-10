@@ -3,31 +3,31 @@ The AthleteFuel MVP aims to provide a web-based solution that allows athletes an
 
 The MVP will include the following functionalities:
 
--User registration and authentication.
+- User registration and authentication.
 
--User profile configuration, including training goals and time zone.
+- User profile configuration, including training goals and time zone.
 
--Creation and management of workout plans and scheduled workout sessions.
+- Creation and management of workout plans and scheduled workout sessions.
 
--Registration of supplements and scheduling of supplement intake (time, dosage, and frequency).
+- Registration of supplements and scheduling of supplement intake (time, dosage, and frequency).
 
--Generation and delivery of reminders for workouts and supplement intake.
+- Generation and delivery of reminders for workouts and supplement intake.
 
--Notifications (email notifications may be included as an optional feature).
+- Notifications (email notifications may be included as an optional feature).
 
--Visualization of schedules through a calendar or agenda view.
+- Visualization of schedules through a calendar or agenda view.
 
 Out of Scope (Future Versions)
 
--AI-based recommendations for workouts or supplements.
+- AI-based recommendations for workouts or supplements.
 
--Integration with wearable devices (e.g., smartwatches).
+- Integration with wearable devices (e.g., smartwatches).
 
--Multi-user coaching plans (trainer → athletes).
+- Multi-user coaching plans (trainer → athletes).
 
--Payment systems or subscriptions.
+- Payment systems or subscriptions.
 
--Mobile push notifications.
+- Mobile push notifications.
 
 
 ### System Dimensions and Non-Functional Requirements
