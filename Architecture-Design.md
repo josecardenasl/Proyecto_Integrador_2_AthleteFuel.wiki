@@ -154,7 +154,7 @@ Represents an in-app notification delivered to the user.
 
 ## Component Description
 ### System Components
-1. Web Frontend
+### 1. Web Frontend
 
 - Responsibility: User interaction, schedule visualization, data input.
 
@@ -166,7 +166,7 @@ Represents an in-app notification delivered to the user.
 
 - Option B: React + Tailwind CSS consuming a REST API.
 
-2. Backend API
+### 2. Backend API
 
 Responsibility: Business logic, validation, authentication, authorization, and data processing.
 
@@ -174,7 +174,7 @@ Technologies:
 
 Django + Django REST Framework (recommended).
 
-3. Database
+### 3. Database
 
 Responsibility: Persistent storage of users, routines, supplements, reminders, and notifications.
 
@@ -182,7 +182,7 @@ Technology:
 
 PostgreSQL or MySQL.
 
-4. Reminder and Notification Service (Background Processing)
+### 4. Reminder and Notification Service (Background Processing)
 
 Responsibility: Scheduling and execution of reminder delivery.
 
@@ -194,7 +194,7 @@ Celery Beat for scheduling.
 
 Redis as a message broker.
 
-5. External Email Service (Optional)
+### 5. External Email Service (Optional)
 
 Responsibility: Delivery of email reminders.
 
