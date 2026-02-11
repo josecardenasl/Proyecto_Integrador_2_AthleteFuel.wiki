@@ -151,3 +151,65 @@ Represents an in-app notification delivered to the user.
 - Notifications are generated from Reminders and belong to a User.
 ### Context diagram
 <img width="732" height="761" alt="image" src="https://github.com/user-attachments/assets/98663e6e-60de-4b88-ab0a-4eae4dae2ebf" />
+
+## Component Description
+### System Components
+1. Web Frontend
+
+- Responsibility: User interaction, schedule visualization, data input.
+
+- Features: Authentication, workout and supplement management, notifications display.
+
+- Technologies:
+
+-- Option A: Django Templates + Bootstrap/Tailwind.
+
+-- Option B: React + Tailwind CSS consuming a REST API.
+
+2. Backend API
+
+Responsibility: Business logic, validation, authentication, authorization, and data processing.
+
+Technologies:
+
+Django + Django REST Framework (recommended).
+
+3. Database
+
+Responsibility: Persistent storage of users, routines, supplements, reminders, and notifications.
+
+Technology:
+
+PostgreSQL or MySQL.
+
+4. Reminder and Notification Service (Background Processing)
+
+Responsibility: Scheduling and execution of reminder delivery.
+
+Technologies:
+
+Celery Worker for asynchronous tasks.
+
+Celery Beat for scheduling.
+
+Redis as a message broker.
+
+5. External Email Service (Optional)
+
+Responsibility: Delivery of email reminders.
+
+Examples:
+
+SendGrid, Mailgun, or SMTP-based email service.
+
+Component Interfaces
+
+Frontend ↔ Backend API: HTTPS (JSON).
+
+Backend API ↔ Database: SQL via ORM.
+
+Worker ↔ Database: Query scheduled reminders.
+
+Worker ↔ Email Service: API or SMTP.
+
+Backend API ↔ Notification Storage: Create in-app notifications.
