@@ -108,44 +108,44 @@ Non-Functional Requirements
 
 - #### User
 
-Stores user data such as name, email, encrypted password, time zone, goals, and notification preferences.
+- Stores user data such as name, email, encrypted password, time zone, goals, and notification preferences.
 
-WorkoutPlan
+- #### WorkoutPlan
 
-Represents a training plan created by the user.
+- Represents a training plan created by the user.
 
-WorkoutSession
+- #### WorkoutSession
 
-A scheduled workout session with date, time, duration, type, and completion status.
+- A scheduled workout session with date, time, duration, type, and completion status.
 
-Supplement
+- #### Supplement
 
-Represents a supplement registered by the user.
+- Represents a supplement registered by the user.
 
-SupplementIntakeSchedule
+- #### SupplementIntakeSchedule
 
-Defines when and how a supplement should be consumed (time, dosage, frequency, date range).
+- Defines when and how a supplement should be consumed (time, dosage, frequency, date range).
 
-Reminder
+- #### Reminder
 
-Represents a scheduled reminder for a workout or supplement intake.
+- Represents a scheduled reminder for a workout or supplement intake.
 
-Notification
+- #### Notification
 
 Represents an in-app notification delivered to the user.
 
-Entity Relationships
+- #### Entity Relationships
 
-A User can have multiple WorkoutPlans.
+- A User can have multiple WorkoutPlans.
 
-A WorkoutPlan contains multiple WorkoutSessions.
+- A WorkoutPlan contains multiple WorkoutSessions.
 
-A User can register multiple Supplements.
+- A User can register multiple Supplements.
 
-A User can have multiple SupplementIntakeSchedules, each associated with one Supplement.
+- A User can have multiple SupplementIntakeSchedules, each associated with one Supplement.
 
-A User can have multiple Reminders.
+- A User can have multiple Reminders.
 
-Reminders are associated with either a WorkoutSession or a SupplementIntakeSchedule.
+- Reminders are associated with either a WorkoutSession or a SupplementIntakeSchedule.
 
-Notifications are generated from Reminders and belong to a User.
+- Notifications are generated from Reminders and belong to a User.
