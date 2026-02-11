@@ -188,11 +188,11 @@ Responsibility: Scheduling and execution of reminder delivery.
 
 Technologies:
 
-Celery Worker for asynchronous tasks.
+- Celery Worker for asynchronous tasks.
 
-Celery Beat for scheduling.
+- Celery Beat for scheduling.
 
-Redis as a message broker.
+- Redis as a message broker.
 
 ### 5. External Email Service (Optional)
 
@@ -202,14 +202,14 @@ Examples:
 
 SendGrid, Mailgun, or SMTP-based email service.
 
-Component Interfaces
+#### Component Interfaces:
 
-Frontend ↔ Backend API: HTTPS (JSON).
+- Frontend ↔ Backend API: HTTPS (JSON).
 
-Backend API ↔ Database: SQL via ORM.
+- Backend API ↔ Database: SQL via ORM.
 
-Worker ↔ Database: Query scheduled reminders.
+- Worker ↔ Database: Query scheduled reminders.
 
-Worker ↔ Email Service: API or SMTP.
+- Worker ↔ Email Service: API or SMTP.
 
-Backend API ↔ Notification Storage: Create in-app notifications.
+- Backend API ↔ Notification Storage: Create in-app notifications.
