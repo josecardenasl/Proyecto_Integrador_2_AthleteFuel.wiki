@@ -1,3 +1,3 @@
-<img width="936" height="685" alt="image" src="https://github.com/user-attachments/assets/56a018bf-f4fc-4ce3-9a6f-fb6420589a7b" />
+<img width="1387" height="999" alt="image" src="https://github.com/user-attachments/assets/e67c3e84-1211-4d92-8bbb-f129c486f855" />
 
 Green boxes = MVP stories, Yellow = future, Red = Type
