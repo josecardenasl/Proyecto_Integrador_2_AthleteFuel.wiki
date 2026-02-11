@@ -106,35 +106,35 @@ Non-Functional Requirements
 ## Domain Modeling
 ### Main Domain Entities
 
-- #### User
+- #### User:
 
 - Stores user data such as name, email, encrypted password, time zone, goals, and notification preferences.
 
-- #### WorkoutPlan
+- #### WorkoutPlan:
 
 - Represents a training plan created by the user.
 
-- #### WorkoutSession
+- #### WorkoutSession:
 
 - A scheduled workout session with date, time, duration, type, and completion status.
 
-- #### Supplement
+- #### Supplement:
 
 - Represents a supplement registered by the user.
 
-- #### SupplementIntakeSchedule
+- #### SupplementIntakeSchedule:
 
 - Defines when and how a supplement should be consumed (time, dosage, frequency, date range).
 
-- #### Reminder
+- #### Reminder:
 
 - Represents a scheduled reminder for a workout or supplement intake.
 
-- #### Notification
+- #### Notification:
 
 Represents an in-app notification delivered to the user.
 
-- #### Entity Relationships
+- #### Entity Relationships:
 
 - A User can have multiple WorkoutPlans.
 
