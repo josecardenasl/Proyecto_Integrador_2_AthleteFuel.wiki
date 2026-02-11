@@ -149,3 +149,4 @@ Represents an in-app notification delivered to the user.
 - Reminders are associated with either a WorkoutSession or a SupplementIntakeSchedule.
 
 - Notifications are generated from Reminders and belong to a User.
+<img width="732" height="761" alt="image" src="https://github.com/user-attachments/assets/98663e6e-60de-4b88-ab0a-4eae4dae2ebf" />
