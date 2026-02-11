@@ -162,9 +162,9 @@ Represents an in-app notification delivered to the user.
 
 - Technologies:
 
--- Option A: Django Templates + Bootstrap/Tailwind.
+- Option A: Django Templates + Bootstrap/Tailwind.
 
--- Option B: React + Tailwind CSS consuming a REST API.
+- Option B: React + Tailwind CSS consuming a REST API.
 
 2. Backend API
 
