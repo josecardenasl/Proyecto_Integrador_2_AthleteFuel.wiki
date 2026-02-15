@@ -180,7 +180,7 @@ Responsibility: Persistent storage of users, routines, supplements, reminders, a
 
 Technology:
 
-PostgreSQL or SQLite.
+Dynamo db.
 
 ### 4. Reminder and Notification Service (Background Processing)
 
