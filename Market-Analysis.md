@@ -30,3 +30,21 @@ The market can be segmented as follows:
 - Users looking for simple web-based solutions
 
 Each segment shares a common need: structured planning to improve performance and consistency.
+
+## 3. Target Customers
+
+AthleteFuel primarily targets:
+
+- Young adults (18–35 years old)
+- University athletes
+- Gym users who follow supplement routines
+- Individuals seeking structured workout organization
+
+### Key Insights:
+
+- They value simplicity and clarity over complex analytics.
+- They prefer accessible web-based tools that do not require complex setup.
+- They seek performance improvement and better routine adherence.
+- Many already consume supplements but lack structured timing management.
+
+AthleteFuel addresses these behavioral patterns by offering a centralized web platform focused on organization and efficiency.
