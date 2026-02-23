@@ -17,3 +17,7 @@ To provide athletes with a simple and reliable web-based tool that helps them pl
 To become a scalable and innovative digital platform for athletic planning, expanding its features to include performance analytics, progress tracking, and personalized training recommendations in the future.
 
 AthleteFuel aims to continuously evolve through modern cloud technologies and user-centered design, maintaining coherence with its value proposition: simplicity, organization, and performance optimization.
+
+### Value Proposition
+
+AthleteFuel differentiates itself by combining workout scheduling and supplement planning into one centralized web platform, powered by a scalable serverless architecture.
