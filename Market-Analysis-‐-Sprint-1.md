@@ -8,6 +8,9 @@ Despite this high engagement, many athletes rely on disconnected tools (notes ap
 
 This demonstrates a clear opportunity for an integrated web-based planning platform like AthleteFuel.
 
+## Identified problem: 
+Most existing solutions focus exclusively on caloric nutrition or routine tracking, but none simply combine workout planning with precise supplement intake management in a single accessible web tool.
+
 ## 2. Market Segmentation
 
 The market can be segmented as follows:
