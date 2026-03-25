@@ -1,90 +1,37 @@
 
-## 3. Producto o Servicio
+## 3. Product or Service
 
-### Descripción del Producto / Servicio
+### Product / Service Description
 
-AthleteFuel es una aplicación web que permite a los usuarios:
+AthleteFuel is a web application that allows users to:
 
-- *Registrarse y autenticarse* de forma segura mediante email y contraseña
-- *Planificar entrenamientos*: crear planes de entrenamiento con tipo, duración y notas
-- *Gestionar suplementos*: registrar suplementos con nombre, dosis y momento del día de consumo
-- *Configurar perfil*: establecer metas de entrenamiento personales
-- *Visualizar todo* desde un dashboard centralizado
+- **Register and authenticate** securely using email and password  
+- **Plan workouts**: create training plans with type, duration, and notes  
+- **Manage supplements**: log supplements with name, dosage, and time of intake  
+- **Configure profile**: set personal training goals  
+- **Visualize everything** from a centralized dashboard  
 
-La aplicación está construida sobre una arquitectura serverless con AWS Lambda y DynamoDB, garantizando escalabilidad y bajo costo operativo, con un frontend en React + Tailwind CSS que ofrece una experiencia de usuario moderna y responsive.
+The application is built on a serverless architecture using AWS Lambda and DynamoDB, ensuring scalability and low operational cost, with a React + Tailwind CSS frontend that delivers a modern and responsive user experience.
 
-### Propuesta de Valor
+---
 
-> *"Una sola plataforma para organizar todo tu entrenamiento y suplementación, sin complicaciones."*
+### Value Proposition
 
-|
- Beneficio 
-|
- Descripción 
-|
-|
------------
-|
--------------
-|
-|
-**
-Centralización
-**
-|
- Entrenamientos y suplementos en un mismo lugar, sin necesidad de múltiples apps 
-|
-|
-**
-Simplicidad
-**
-|
- Interfaz intuitiva diseñada para usarse antes, durante y después del entrenamiento 
-|
-|
-**
-Accesibilidad
-**
-|
- 100% web, sin descargas, funciona desde cualquier dispositivo con navegador 
-|
-|
-**
-Bajo costo
-**
-|
- Modelo freemium accesible para atletas individuales 
-|
+> **"A single platform to organize all your training and supplementation, without complications."**
 
-*Diferenciadores frente a la competencia:*
+| Benefit | Description |
+|--------|------------|
+| **Centralization** | Workouts and supplements in one place, without the need for multiple apps |
+| **Simplicity** | Intuitive interface designed to be used before, during, and after training |
+| **Accessibility** | 100% web-based, no downloads required, works from any device with a browser |
+| **Low Cost** | Affordable freemium model for individual athletes |
 
-|
- Aplicación 
-|
- Diferenciador de AthleteFuel 
-|
-|
-------------
-|
-------------------------------
-|
-|
-**
-MyFitnessPal
-**
-|
- AthleteFuel combina planificación de entrenamientos + suplementos. MyFitnessPal se limita a nutrición calórica 
-|
-|
-**
-Trainerize
-**
-|
- AthleteFuel es independiente y no requiere entrenador. Trainerize requiere suscripción paga 
-|
-|
-**
-Strong
-**
-|
- AthleteFuel integra gestión de suplementos. Strong solo cubre tracking de rutinas de gym
+---
+
+### Differentiators Compared to Competitors
+
+| Application | AthleteFuel Differentiator |
+|------------|--------------------------|
+| **MyFitnessPal** | AthleteFuel combines workout planning + supplements. MyFitnessPal focuses only on caloric nutrition |
+| **Trainerize** | AthleteFuel is independent and does not require a coach. Trainerize requires a paid subscription |
+| **Strong** | AthleteFuel integrates supplement management. Strong only covers gym routine tracking |
