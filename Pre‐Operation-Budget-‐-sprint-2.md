@@ -2,8 +2,6 @@
 
 ### Pre-Operation Budget
 
-> **Note:** All values are expressed in Colombian pesos (COP). This budget reflects the estimated cost to develop the AthleteFuel MVP through market launch, based on a 5-person team working over approximately 4 months.
-
 | LINE ITEM | UNIT | UNIT COST (COP) | QUANTITY | SUBTOTAL (COP) |
 |---|---|---|---|---|
 | **PERSONNEL** | | | | |
