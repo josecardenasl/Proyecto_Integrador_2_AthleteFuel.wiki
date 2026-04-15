@@ -1,4 +1,4 @@
-## 4. Finances
+
 
 ### Pre-Operation Budget
 
