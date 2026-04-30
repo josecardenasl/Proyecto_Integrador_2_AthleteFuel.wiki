@@ -1,22 +1,7 @@
-# Proyecto Integrador 2 — Documento Maestro Sprint 2
-
----
-
-## ⚠️ Notas Importantes
-
-- Por cada sprint es necesario tener un repositorio de las ceremonias hechas al interior del equipo, con sus respectivas evidencias *(grabaciones, fotos, actas de reuniones)*. Estas evidencias tendrán un peso en la rúbrica de evaluación.
-- En este documento se enuncian los contenidos de cada entrega, pero no serán documentos en Word, sino que serán **secciones dentro de una Wiki** *(o su elemento homólogo en la herramienta de gestión del proyecto en la que se esté trabajando)*.
-- En cada entrega hay una presentación, y cada presentación tiene contenidos asociados.
-- La sustentación de cada entrega es de **carácter obligatorio**. Si un integrante no asiste a la sustentación, tendrá una nota **0.0** en el Sprint.
-- Este documento estará disponible en Interactiva y en Teams.
-
----
-
 ## Entrega Sprint 2
 
-> En este Sprint nos centramos en **iterar y mejorar la implementación del producto**. SE ESPERAN AVANCES SUBSTANCIALES A NIVEL DE DESARROLLO.
+> En este Sprint nos centramos en **iterar y mejorar la implementación del producto**.
 
-> ⚠️ Recuerden que todo esto debe diligenciarse en la plataforma de gestión de proyectos. **NO se recibe un documento por aparte; SOLO SE REVISA LA HERRAMIENTA DE GESTIÓN DE PROYECTOS.**
 
 ### Entregables
 
@@ -254,19 +239,6 @@ El proyecto debe tener una estrategia de pruebas automáticas que garanticen la 
 - README actualizado en backend y frontend.
 
 ---
-
-## Sustentación
-
-### Para el Cliente
-
-Estructura sugerida tipo *pitch*:
-
-1. **Problema:** Deportistas sin control centralizado de entrenamientos y suplementos.
-2. **Solución:** AthleteFuel — plataforma intuitiva y accesible.
-3. **Demo:** Registro → crear entrenamiento → agendar suplemento → ver historial en calendario.
-4. **Deudas:** Mencionar cualquier funcionalidad comprometida no entregada y próximos pasos (Sprint 3).
-
-### Para el Profesor
 
 | Área | Descripción |
 | --- | --- |
