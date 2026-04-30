@@ -2,29 +2,6 @@
 
 > En este Sprint nos centramos en **iterar y mejorar la implementación del producto**.
 
-
-### Entregables
-
-- ✔️ Producto Software con la funcionalidad comprometida para el **Sprint 2**
-- ✔️ Actualización de los documentos de las entregas pasadas *(solo si se considera necesario)*
-- ✔️ Backlog al día *(¡Es necesario cerrar los Sprints!)*
-- ✔️ Evidencias de las ceremonias
-- ✔️ Segunda versión del Caso de Negocio
-- ✔️ Casos de Prueba diseñados y ejecutados para el **Sprint 2**
-- ✔️ Pruebas Automáticas de Software
-- ✔️ Protocolo para las Pruebas de Usabilidad
-- ✔️ Sustentación *(hay sustentación para los clientes y para los profesores)*
-
-### Pesos en la Nota
-
-| Entregable | Peso en la nota |
-| --- | --- |
-| Caso de Negocio | 20 |
-| Pruebas Automáticas de Software | 20 |
-| Protocolo Pruebas de Usabilidad | 10 |
-| Desarrollo MVP V2 | 30 |
-| Presentación | 20 |
-
 ---
 
 ## 4. Finanzas — Segunda versión del Caso de Negocio
