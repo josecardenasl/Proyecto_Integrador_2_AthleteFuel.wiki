@@ -1,0 +1,1 @@
+http://athletefuel-frontend-prod.s3-website-us-east-1.amazonaws.com
