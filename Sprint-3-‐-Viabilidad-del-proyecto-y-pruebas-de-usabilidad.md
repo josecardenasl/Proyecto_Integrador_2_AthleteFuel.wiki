@@ -1,4 +1,4 @@
-## 1. Caso de Negocio – Versión Final
+## Caso de Negocio – Versión Final
 
 ### Sección 6. Viabilidad del Proyecto
 
@@ -18,7 +18,7 @@ AthleteFuel es un proyecto técnica y operativamente viable gracias a su arquite
 
 ---
 
-## 2. Resultados de Pruebas de Usabilidad
+## Resultados de Pruebas de Usabilidad
 
 ### Protocolo
 
