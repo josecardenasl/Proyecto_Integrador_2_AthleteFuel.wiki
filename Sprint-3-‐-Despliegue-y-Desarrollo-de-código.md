@@ -1,4 +1,4 @@
-## 4. Despliegue de la Aplicación
+## Despliegue de la Aplicación
 
 ### Infraestructura
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 5. Desarrollo de Código – Sprint 3
+## Desarrollo de Código – Sprint 3
 
 ### Cumplimiento Funcional
 
